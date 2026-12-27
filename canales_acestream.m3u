@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiafanart_sincolor1.xml.gz, https://raw.githubusercontent.com/Icastresana/lista1/main/epg.xml, https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz, https://iptvx.one/EPG, https://github.com/acidjesuz/EPGTalk/raw/refs/heads/master/Latino_guide.xml.gz"
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/4gmMBFhz/elcano.jpg" group-title="Elcano" tvg-id="",ELCANO
-https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes_acestream.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4gmMBFhz/elcano.jpg" group-title="Elcano" tvg-id="" content-type="playlist",ELCANO
+https://ipfs.filebase.io/ipns/k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr/hashes.m3u
 
 #EXTINF:-1 tvg-logo="" group-title="1RFEF" tvg-id="Canal 1", Canal 1 ...37d
 http://127.0.0.1:6878/ace/getstream?id=c1ee6e1e0ef5928d8261f855c417de21794f437d
@@ -19,7 +19,7 @@ http://127.0.0.1:6878/ace/getstream?id=8677d339ecddd75165c0015025f598b6215974cf
 http://127.0.0.1:6878/ace/getstream?id=cc9b7f5fe416069a2110da0909b0f915043c468b
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="Liga" tvg-id="M+ LaLiga HD", M. LaLiga --> New Loop ...e38
 http://127.0.0.1:6878/ace/getstream?id=31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="Liga" tvg-id="M+ LaLiga HD", Movistar la liga HDR --> NEW ERA III ...b98
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="Liga" tvg-id="M+ LaLiga HD", Movistar La liga HDR --> NEW ERA III ...b98
 http://127.0.0.1:6878/ace/getstream?id=7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="Liga" tvg-id="M+ LaLiga HD", MOVISTAR LALIGA --> NEW ERA VI ...ed7
 http://127.0.0.1:6878/ace/getstream?id=0b5f802f2de6488b4023d0f05195486e19d81ed7
@@ -34,14 +34,14 @@ http://127.0.0.1:6878/ace/getstream?id=22178d72e0f255dedd7e56f9474fea879289a6f1
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="DAZN LaLiga" tvg-id="DAZN LaLiga HD", DAZN LaLiga --> New Loop ...96a
-http://127.0.0.1:6878/ace/getstream?id=dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="DAZN LaLiga" tvg-id="DAZN LaLiga HD", DAZN LaLiga --> New Loop ...13e
 http://127.0.0.1:6878/ace/getstream?id=45ee8e08bb341a56b2ed36da327e2e9fee54d13e
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="DAZN LaLiga" tvg-id="DAZN LaLiga HD", DAZN LaLiga --> New Loop ...96a
+http://127.0.0.1:6878/ace/getstream?id=dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="DAZN LaLiga" tvg-id="DAZN LaLiga HD", DAZN LaLiga 1080 --> New Loop ...5e4
+http://127.0.0.1:6878/ace/getstream?id=13c69c7df19c8c323800d5a3dc6da20f38e295e4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="DAZN LaLiga" tvg-id="DAZN LaLiga HD", DAZN LALIGA --> NEW ERA VI ...1cb
 http://127.0.0.1:6878/ace/getstream?id=3097d7e7ff0fe414711ee067a841168b6f5671cb
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="DAZN LaLiga" tvg-id="DAZN LaLiga HD", DAZN liga --> NEW ERA III ...e61
-http://127.0.0.1:6878/ace/getstream?id=f43ef903dc750610978b47df47a0cb389413fe61
 
 
 
@@ -69,6 +69,8 @@ http://127.0.0.1:6878/ace/getstream?id=86262568aa72b956b06ac67b1c310a32248a0e98
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes.png" group-title="M Deportes" tvg-id="M+ Deportes HD", M. Deportes HD --> New Loop ...2b3
 http://127.0.0.1:6878/ace/getstream?id=acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes.png" group-title="M Deportes" tvg-id="M+ Deportes HD", M. Deportes HD --> New Loop ...3f2
+http://127.0.0.1:6878/ace/getstream?id=bf391d7059c905a449a28671714afde5ee3c03f2
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes.png" group-title="M Deportes" tvg-id="M+ Deportes HD", Movistar Deportes --> NEW ERA III ...b47
 http://127.0.0.1:6878/ace/getstream?id=af393f93814d03160d48d2730759593b7bea5b47
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%202.png" group-title="M Deportes" tvg-id="M+ Deportes 2 HD", M. Deportes 2 HD --> New Loop ...2b5
@@ -109,12 +111,20 @@ http://127.0.0.1:6878/ace/getstream?id=9732997a3f8e243f8a4b2bb780892909b32f9990
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%201.png" group-title="Dazn" tvg-id="DAZN 1 HD", DAZN1 --> New Loop ...151
 http://127.0.0.1:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%201.png" group-title="Dazn" tvg-id="DAZN 1 HD", DAZN 1 --> LOS OTROS ...ba7
+http://127.0.0.1:6878/ace/getstream?id=814aa64ce377a9ff6b66e1e0c78aeab764065ba7
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%202.png" group-title="Dazn" tvg-id="DAZN 2 HD", DAZN2 --> New Loop ...516
 http://127.0.0.1:6878/ace/getstream?id=b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%202.png" group-title="Dazn" tvg-id="DAZN 2 HD", DAZN 2 --> LOS OTROS ...c73
+http://127.0.0.1:6878/ace/getstream?id=3dea42ab91badf43704cc89ab69b2501e221bc73
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%203.png" group-title="Dazn" tvg-id="DAZN 3 HD", DAZN3 --> New Loop ...df9
 http://127.0.0.1:6878/ace/getstream?id=d1d9ec2361a6ac8edc0b2841866383768cc28df9
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%203.png" group-title="Dazn" tvg-id="DAZN 3 HD", DAZN 3 --> LOS OTROS ...f33
+http://127.0.0.1:6878/ace/getstream?id=4f6e522a34ac5bbb9f3b1a2370a3a7a79dbcdf33
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%204.png" group-title="Dazn" tvg-id="DAZN 4 HD", DAZN4 --> New Loop ...3b8
 http://127.0.0.1:6878/ace/getstream?id=7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%204.png" group-title="Dazn" tvg-id="DAZN 4 HD", DAZN 4 --> LOS OTROS ...d43
+http://127.0.0.1:6878/ace/getstream?id=a031d0dfe274308cef77c5cee7e7544a40415d43
 
 
 
@@ -135,15 +145,6 @@ http://127.0.0.1:6878/ace/getstream?id=ee4646aae30d862e0d9d453998a344a60aaa7cde
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" group-title="Eurosport" tvg-id="Eurosport 1 HD", Eurosport 1 --> NEW ERA III ...50d
-http://127.0.0.1:6878/ace/getstream?id=62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" group-title="Eurosport" tvg-id="Eurosport 2", Eurosport 2 (DETENIDO) --> NEW ERA III ...9fd
-http://127.0.0.1:6878/ace/getstream?id=32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
-
-
-
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Movistar%20Plus.png" group-title="Otros M" tvg-id="Movistar Plus HD", MOVISTAR + --> NEW ERA VI ...ec9
 http://127.0.0.1:6878/ace/getstream?id=67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Movistar%20Plus.png" group-title="Otros M" tvg-id="Movistar Plus HD", Movistar+ --> NEW ERA III ...056
@@ -157,8 +158,8 @@ http://127.0.0.1:6878/ace/getstream?id=872608e734992db636eb79426802cd08f4029afb
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Onetoro.png" group-title="Otros" tvg-id="Onetoro", Onetoro (SOLO EVENTOS) --> NEW ERA III ...216
-http://127.0.0.1:6878/ace/getstream?id=889db6c87a28fd5b3092333b63bcdddf05d26216
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Real%20Madrid%20TV.png" group-title="Otros" tvg-id="Real Madrid TV", Real Madrid TV --> New Loop ...1b4
+http://127.0.0.1:6878/ace/getstream?id=f5341f8fecbd060a7ad4ef812fef82fc7b0821b4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="Otros" tvg-id="Teledeporte", TELEDEPORTE Spain --> New Loop ...48e
 http://127.0.0.1:6878/ace/getstream?id=4048be88f84250719e864868e537612f389df48e
 
@@ -166,12 +167,32 @@ http://127.0.0.1:6878/ace/getstream?id=4048be88f84250719e864868e537612f389df48e
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Comedy%20Central.png" group-title="TDT" tvg-id="Comedy Central HD", Comedy Central --> NEW ERA III ...4ad
-http://127.0.0.1:6878/ace/getstream?id=e1c2c2a74a3688066526e5ff212e13d2101f44ad
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Disney%20Channel.png" group-title="TDT" tvg-id="Disney Channel", Disney Channel --> NEW ERA III ...6cc
-http://127.0.0.1:6878/ace/getstream?id=94f87e54d3ad4660c800d2ec46b14ba29e0186cc
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Calle%2013.png" group-title="TDT" tvg-id="Calle 13 HD", Calle 13 --> NEW ERA III ...fa0
-http://127.0.0.1:6878/ace/getstream?id=296007b6a8c2ea9ceb7d6528f5e5e109c3142fa0
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%201.png" group-title="TDT" tvg-id="La 1 HD", LA 1 Spain --> New Loop ...6dd
+http://127.0.0.1:6878/ace/getstream?id=9c079e1bbd01814c107e89187b8c24ba0ac306dd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%202.png" group-title="TDT" tvg-id="La 2", LA 2 --> New Loop ...f58
+http://127.0.0.1:6878/ace/getstream?id=ae4c7ebf22f8803b28c72a7ccd464199672fff58
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Antena%203.png" group-title="TDT" tvg-id="Antena 3 HD", ANTENA 3 Spain --> New Loop ...876
+http://127.0.0.1:6878/ace/getstream?id=ea8e71ca4c755812bb753838a31f5357426f2876
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Boing.png" group-title="TDT" tvg-id="Boing", BOING Spain --> New Loop ...710
+http://127.0.0.1:6878/ace/getstream?id=04dc4964d2bddf41da7da028397ed2a3feeea710
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Comedy%20Central.png" group-title="TDT" tvg-id="Comedy Central HD", Comedy Central HD --> New Loop ...2d7
+http://127.0.0.1:6878/ace/getstream?id=e6f400934c4a61473f8584f47329ad3e09daf2d7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Disney%20Channel.png" group-title="TDT" tvg-id="Disney Channel", Disney Junior Spain --> New Loop ...bed
+http://127.0.0.1:6878/ace/getstream?id=280a92fe6ab989ff95cc744ab3e22b50e7829bed
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%20Sexta.png" group-title="TDT" tvg-id="La Sexta HD", laSexta HD Spain --> New Loop ...ecf
+http://127.0.0.1:6878/ace/getstream?id=6fa8e5288e9b91c926134362f7c01320f3eb7ecf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/MTV%20Espa%C3%B1a.png" group-title="TDT" tvg-id="MTV España", MTV Spain --> New Loop ...63c
+http://127.0.0.1:6878/ace/getstream?id=9a84a44833e4b8dc39a296584d4f587b7ae3163c
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Neox.png" group-title="TDT" tvg-id="Neox", neox Spain --> New Loop ...542
+http://127.0.0.1:6878/ace/getstream?id=5a7c41f2a3d22446cb80dc9c9f9d1f26867bc542
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Nova.png" group-title="TDT" tvg-id="Nova", NOVA Spain --> New Loop ...efe
+http://127.0.0.1:6878/ace/getstream?id=d88f53277cbff8bca0d63d17502d72746b115efe
+#EXTINF:-1 tvg-logo="" group-title="TDT" tvg-id="", SYFY HD Spain --> New Loop ...463
+http://127.0.0.1:6878/ace/getstream?id=0abff11099cfe1bb45fac7fd29e996a68a9f1463
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Calle%2013.png" group-title="TDT" tvg-id="Calle 13 HD", CALLE 13 HD Spain --> New Loop ...613
+http://127.0.0.1:6878/ace/getstream?id=91d38e143c3495dabf3ddf0497af98a227aeb613
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/24%20Horas.png" group-title="TDT" tvg-id="24 Horas", 24 HORAS Spain --> New Loop ...446
+http://127.0.0.1:6878/ace/getstream?id=1f437623c3ecd0cd62225af3046c6458628c6446
 
 
 
@@ -179,6 +200,8 @@ http://127.0.0.1:6878/ace/getstream?id=296007b6a8c2ea9ceb7d6528f5e5e109c3142fa0
 
 #EXTINF:-1 tvg-logo="" group-title="Dazn eventos" tvg-id="", EVENTUAL --> NEW ERA VI ...065
 http://127.0.0.1:6878/ace/getstream?id=79c9dbec46dfa7de3acea6e5e05118e17dc0f065
+#EXTINF:-1 tvg-logo="" group-title="Dazn eventos" tvg-id="", Random --> LOS OTROS ...641
+http://127.0.0.1:6878/ace/getstream?id=af98c733ac41e4bbc7f0be03cfe372e540bdc641
 
 
 
@@ -186,8 +209,28 @@ http://127.0.0.1:6878/ace/getstream?id=79c9dbec46dfa7de3acea6e5e05118e17dc0f065
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Acci%C3%B3n.png" group-title="Cine y documentales" tvg-id="M+ Acción HD", Accion --> NEW ERA III ...05d
 http://127.0.0.1:6878/ace/getstream?id=f3a6d058791f0818a3301f9d5eeb60cfb54d905d
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DARK.png" group-title="Cine y documentales" tvg-id="DARK", Dark --> NEW ERA III ...e5d
-http://127.0.0.1:6878/ace/getstream?id=fd7e013b1827db32af3665d1ef5da7fc0cc6ae5d
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/AXN%20Movies.png" group-title="Cine y documentales" tvg-id="AXN Movies HD", AXN Movies Spain --> New Loop ...57c
+http://127.0.0.1:6878/ace/getstream?id=6b4acf7cab48967eccea5c3e89b1e945ceab457c
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Caza%20y%20Pesca.png" group-title="Cine y documentales" tvg-id="Caza y Pesca HD", Caza Y Pesca --> New Loop ...93a
+http://127.0.0.1:6878/ace/getstream?id=bf81155a02b00125b1b96d026f9808cc9acee93a
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Historia.png" group-title="Cine y documentales" tvg-id="Historia", Historia --> NEW ERA III ...a74
+http://127.0.0.1:6878/ace/getstream?id=68982ec52a32a711a44625f6e1a835acd9032a74
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Cine%20Espa%C3%B1ol.png" group-title="Cine y documentales" tvg-id="M+ Cine Español", M+ CINE ESPAnOL HD Spain --> New Loop ...b72
+http://127.0.0.1:6878/ace/getstream?id=dc044c79fcde8ed69ed4c878643b09f09e7ccb72
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Comedia.png" group-title="Cine y documentales" tvg-id="M+ Comedia HD", M+ COMEDIA HD Spain --> New Loop ...40a
+http://127.0.0.1:6878/ace/getstream?id=b5b4cf132f1c655ed2f0aaa759a6012db140740a
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Documentales.png" group-title="Cine y documentales" tvg-id="M+ Documentales HD", M+ Documentales HD Spain --> New Loop ...216
+http://127.0.0.1:6878/ace/getstream?id=3c1b00267a398093848ded743cfdb547e2232216
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Drama.png" group-title="Cine y documentales" tvg-id="M+ Drama HD", M+ DRAMA HD Spain --> New Loop ...f7e
+http://127.0.0.1:6878/ace/getstream?id=fc469b1e22f9a75bf7079995876955b9b293ef7e
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Estrenos.png" group-title="Cine y documentales" tvg-id="M+ Estrenos HD", M+ Estrenos --> New Loop ...da0
+http://127.0.0.1:6878/ace/getstream?id=984053fd86da52b0085947109f54a882d3177da0
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Hits.png" group-title="Cine y documentales" tvg-id="M+ Hits HD", M+ Hits HD Spain --> New Loop ...873
+http://127.0.0.1:6878/ace/getstream?id=bb78482832c454dfbb932912d65726619f924873
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Originales.png" group-title="Cine y documentales" tvg-id="M+ Originales HD", M+ Originales HD Spain --> New Loop ...8bc
+http://127.0.0.1:6878/ace/getstream?id=0364449064d322a1bc0f97d568452053810ef8bc
+#EXTINF:-1 tvg-logo="" group-title="Cine y documentales" tvg-id="", M+ Romance HD Spain --> New Loop ...d7a
+http://127.0.0.1:6878/ace/getstream?id=c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Cine%20Espa%C3%B1ol.png" group-title="Cine y documentales" tvg-id="M+ Cine Español", Movistar Cine Español --> NEW ERA III ...eca
 http://127.0.0.1:6878/ace/getstream?id=f4e37b63fb042d90528585741a39851af543deca
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Comedia.png" group-title="Cine y documentales" tvg-id="M+ Comedia HD", Movistar Comedia --> NEW ERA III ...fcb
@@ -198,12 +241,12 @@ http://127.0.0.1:6878/ace/getstream?id=6317bdcbe852dce829e5c647cce4da04a7dcb7f5
 http://127.0.0.1:6878/ace/getstream?id=fe6dead974cebbb7626458a763ff0e2150dffbe0
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Hits.png" group-title="Cine y documentales" tvg-id="M+ Hits HD", Movistar Hits --> NEW ERA III ...8f4
 http://127.0.0.1:6878/ace/getstream?id=0bb012ac0e815b413831687a4a9b61777b3338f4
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Navidad.png" group-title="Cine y documentales" tvg-id="M+ Navidad", Movistar Navidad --> NEW ERA III ...c36
+http://127.0.0.1:6878/ace/getstream?id=887ac58d9ede35d19364c1959d9e78a78f288c36
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Originales.png" group-title="Cine y documentales" tvg-id="M+ Originales HD", Movistar Originales --> NEW ERA III ...1ce
 http://127.0.0.1:6878/ace/getstream?id=60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
-#EXTINF:-1 tvg-logo="" group-title="Cine y documentales" tvg-id="", Movistar Romance --> NEW ERA III ...bc7
-http://127.0.0.1:6878/ace/getstream?id=9ebc9eed6bd8d8a278b7aaab1513dd9ad2299bc7
-#EXTINF:-1 tvg-logo="" group-title="Cine y documentales" tvg-id="", Movistar Terror --> NEW ERA III ...c36
-http://127.0.0.1:6878/ace/getstream?id=887ac58d9ede35d19364c1959d9e78a78f288c36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Thriller.png" group-title="Cine y documentales" tvg-id="M+ Thriller", Movistar Thriller --> NEW ERA III ...925
+http://127.0.0.1:6878/ace/getstream?id=eb375b7b181c1a64f2e5d0c43cf4ade885d62925
 
 
 
@@ -211,6 +254,17 @@ http://127.0.0.1:6878/ace/getstream?id=887ac58d9ede35d19364c1959d9e78a78f288c36
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png" group-title="1RFEF" tvg-id="Primera Federación", 1 Federacion (SOLO EVENTOS) --> NEW ERA III ...ac1
 http://127.0.0.1:6878/ace/getstream?id=6adb885bc4b91164c17bcf99375b68c41abe6ac1
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" group-title="Baloncesto" tvg-id="DAZN Baloncesto", DAZN Baloncesto --> LOS OTROS ...2bb
+http://127.0.0.1:6878/ace/getstream?id=a0d5be039ed15c6212adc34c9258f3139efa22bb
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%202.png" group-title="Baloncesto" tvg-id="DAZN Baloncesto 2", DAZN Baloncesto 2 --> LOS OTROS ...8ba
+http://127.0.0.1:6878/ace/getstream?id=aa9dff1aa53ad31d892559bd594c8d89aaadc8ba
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%203.png" group-title="Baloncesto" tvg-id="DAZN Baloncesto 3", DAZN Baloncesto 3 --> LOS OTROS ...9c1
+http://127.0.0.1:6878/ace/getstream?id=5e3c3a2c9e16e04a4ef26a1aad509e709d73c9c1
 
 
 
